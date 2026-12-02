@@ -228,13 +228,13 @@ If you have any questions, please send your request to the email below.
   - **You can use the demo version to see if it's applicable to your program before you commit to the donation and full versions.**
 - [Patreon](https://www.patreon.com/vxlang)
   - [VxLang subscription](https://www.patreon.com/c/vxlang/shop)
-  - [About Patreon subscriptions](https://www.patreon.com/posts/about-patreon-116564758)
+  - [About Patreon subscriptions](https://vxlang.github.io/page_1.html)
 
 ## Latest Version & Update(News)
 
 - [Download](https://vxlang.github.io/pages/purchase/)
-  - Full: ver.2.7.2.0
-    - [Update Note](https://www.patreon.com/vxlang/posts/vxlang-2-7-1-1-174926288)
+  - Full: ver.2.7.3.0
+    - [Update Note](https://www.patreon.com/vxlang/posts/vxlang-2-7-3-0-177016683)
     
 ---
 
