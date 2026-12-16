@@ -233,8 +233,8 @@ If you have any questions, please send your request to the email below.
 ## Latest Version & Update(News)
 
 - [Download](https://vxlang.github.io/pages/purchase/)
-  - Full: ver.2.8.0.0
-    - [Update Note](https://www.patreon.com/posts/177711804?collection=245901)
+  - Full: ver.2.8.1.0
+    - [Update Note](https://www.patreon.com/vxlang/posts/vxlang-2-8-1-0-178418441)
     
 ---
 
