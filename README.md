@@ -22,7 +22,9 @@
     - Donate and Subscription
       - Patreon
         - [Link](https://www.patreon.com/c/vxlang/shop)
-        - Event
+        - [Event](https://www.patreon.com/vxlang/posts/vxlang-year-end-179403775)
+          - 1. Temporary Expansion of Dev Supporter Membership Slots
+            2. 20% OFF Subscription & 12-Month Ticket
 
 ---
 
